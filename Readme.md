@@ -10,4 +10,4 @@
 > [!Note]
 > While running cells in Jupyter, please make sure that the terminal is pointing to the current working directory to avoid any issues
 
-Thank you :smile
+Thank you :smile:
